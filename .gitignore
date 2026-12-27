@@ -1,0 +1,48 @@
+# === Secrets, Environment & Local Credentials ===
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.key
+*.pem
+*.p12
+providers.json
+detectors.env
+mcp-servers.json
+
+# === Local Runtime State & Personal Conversation Memory ===
+.hub-sync-state.json
+.agents/
+memory/memory.md
+*.log
+
+# === Virtual Environments, Dependencies & Caches (kept local per machine) ===
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/node_modules/
+**/.pw-browsers/
+**/hf_cache/
+**/.tmp/
+**/.recent/
+**/.pytest_cache/
+**/.ruff_cache/
+**/.mypy_cache/
+
+# === Heavy Local Upstream Clones & Scratch Folders ===
+agents/*/repo/
+data/
+scratch/
+tools/
+mcp/
+skills/legacy-loose/
+
+# === OS / IDE Noise ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp

@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "description": "Catalog of Agents Hub modules and their upstream bootstrap instructions.",
+  "agents": [
+    {
+      "id": "skillspector",
+      "category": "security",
+      "tier": "core",
+      "repo_url": "https://github.com/NVIDIA/SkillSpector.git",
+      "install_type": "python_venv_repo",
+      "pip_targets": ["-e", "./repo"],
+      "check_path": "scripts/skillspector_gate.py",
+      "hardware": "CPU compatible (static --no-llm default; optional LLM stage)",
+      "notes": "Recommended first install: acts as the pre-install security gate for all future skills/repos."
+    },
+    {
+      "id": "omnivoice",
+      "category": "audio",
+      "tier": "optional",
+      "repo_url": "https://github.com/k2-fsa/OmniVoice.git",
+      "install_type": "python_venv_repo",
+      "pip_targets": ["-e", "./repo"],
+      "check_path": "scripts/synthesize.py",
+      "hardware": "CPU compatible (slow inference) or CUDA GPU (fast)"
+    },
+    {
+      "id": "agent-reach",
+      "category": "research",
+      "tier": "core",
+      "repo_url": "https://github.com/Panniantong/Agent-Reach.git",
+      "install_type": "python_venv_repo",
+      "pip_targets": ["-e", "./repo"],
+      "check_path": "AGENT.md",
+      "hardware": "CPU / CLI"
+    },
+    {
+      "id": "open-seo",
+      "category": "seo",
+      "tier": "core",
+      "repo_url": "https://github.com/every-app/open-seo.git",
+      "install_type": "clone_only",
+      "check_path": "skills",
+      "hardware": "MCP / Markdown workflows (skills/ included directly)"
+    },
+    {
+      "id": "seo-frameworks",
+      "category": "seo",
+      "tier": "core",
+      "repo_url": null,
+      "install_type": "builtin",
+      "check_path": "SKILL.md",
+      "hardware": "Offline Markdown (uses skills/legacy-seo/)"
+    },
+    {
+      "id": "graphify",
+      "category": "knowledge-graph",
+      "tier": "core",
+      "repo_url": "https://github.com/Graphify-Labs/graphify.git",
+      "install_type": "python_venv_repo",
+      "pip_targets": ["-e", "./repo[all]"],
+      "check_path": "AGENT.md",
+      "hardware": "CPU compatible (optional neo4j/falkordb/postgres/video extras)"
+    },
+    {
+      "id": "strix",
+      "category": "security",
+      "tier": "core",
+      "repo_url": "https://github.com/usestrix/strix.git",
+      "install_type": "python_venv_pip",
+      "pip_targets": ["strix-agent"],
+      "check_path": "scripts/strix_fallback.py",
+      "hardware": "Strix Cloud (no Docker) or Local OSS (requires Docker)"
+    },
+    {
+      "id": "scroll-craft",
+      "category": "frontend",
+      "tier": "core",
+      "repo_url": "https://github.com/nateherkai/scroll-craft.git",
+      "install_type": "self_contained_node",
+      "check_path": "scripts/serve.mjs",
+      "hardware": "Node.js + optional Playwright Chromium + optional KIE_AI_API_KEY"
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "category": "frontend",
+      "tier": "core",
+      "repo_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "install_type": "npm_dir",
+      "check_path": "scripts/design-audit.mjs",
+      "hardware": "Python 3 + Node.js (`npm install` for shadcn / magic / chrome-devtools MCPs)"
+    },
+    {
+      "id": "taste-skill",
+      "category": "frontend",
+      "tier": "core",
+      "repo_url": "https://github.com/Leonxlnx/taste-skill.git",
+      "install_type": "self_contained_node",
+      "check_path": "scripts/run_taste.ps1",
+      "hardware": "Node.js + Chrome/Chromium CDP"
+    },
+    {
+      "id": "linkedin-skills",
+      "category": "social",
+      "tier": "optional",
+      "repo_url": "https://github.com/sergebulaev/linkedin-skills.git",
+      "install_type": "python_venv_repo",
+      "pip_targets": [],
+      "check_path": "AGENT.md",
+      "hardware": "CPU / Draft-ready offline; optional Publora/Apify/Pixfaro in workspace .env"
+    },
+    {
+      "id": "x-skills",
+      "category": "social",
+      "tier": "optional",
+      "repo_url": "https://github.com/sergebulaev/x-skills.git",
+      "install_type": "python_venv_repo",
+      "pip_targets": [],
+      "check_path": "AGENT.md",
+      "hardware": "CPU / Draft-ready offline"
+    },
+    {
+      "id": "instagram-skills",
+      "category": "social",
+      "tier": "optional",
+      "repo_url": "https://github.com/sergebulaev/instagram-skills.git",
+      "install_type": "python_venv_repo",
+      "pip_targets": [],
+      "check_path": "AGENT.md",
+      "hardware": "CPU / Draft-ready offline"
+    },
+    {
+      "id": "youtube-skills",
+      "category": "social",
+      "tier": "optional",
+      "repo_url": "https://github.com/sergebulaev/youtube-skills.git",
+      "install_type": "python_venv_repo",
+      "pip_targets": [],
+      "check_path": "AGENT.md",
+      "hardware": "CPU / Draft-ready offline; optional YOUTUBE_API_KEY"
+    },
+    {
+      "id": "tiktok-skills",
+      "category": "social",
+      "tier": "optional",
+      "repo_url": "https://github.com/sergebulaev/tiktok-skills.git",
+      "install_type": "python_venv_repo",
+      "pip_targets": [],
+      "check_path": "AGENT.md",
+      "hardware": "CPU / Draft-ready offline"
+    },
+    {
+      "id": "threads-skills",
+      "category": "social",
+      "tier": "optional",
+      "repo_url": "https://github.com/sergebulaev/threads-skills.git",
+      "install_type": "python_venv_repo",
+      "pip_targets": [],
+      "check_path": "AGENT.md",
+      "hardware": "CPU / Draft-ready offline"
+    },
+    {
+      "id": "facebook-skills",
+      "category": "social",
+      "tier": "optional",
+      "repo_url": "https://github.com/sergebulaev/facebook-skills.git",
+      "install_type": "python_venv_repo",
+      "pip_targets": [],
+      "check_path": "AGENT.md",
+      "hardware": "CPU / Draft-ready offline"
+    }
+  ],
+  "pure_skills": [
+    {
+      "id": "prompt-master",
+      "repo_url": "https://github.com/nidhinjs/prompt-master.git",
+      "hardware": "Pure Markdown (ready out of the box)"
+    },
+    {
+      "id": "emil-skills",
+      "repo_url": "https://github.com/emilkowalski/skills.git",
+      "hardware": "Pure Markdown (22 design-engineering skills + DESIGN.template.md, ready out of the box)"
+    },
+    {
+      "id": "legacy-seo",
+      "repo_url": null,
+      "hardware": "84 offline SEO/GEO/AEO skills, ready out of the box via seo-frameworks"
+    }
+  ]
+}
