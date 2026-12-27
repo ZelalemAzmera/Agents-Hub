@@ -1,0 +1,10 @@
+{
+  "name": "aaron-he-zhu-seo-geo",
+  "version": "9.9.12",
+  "description": "SEO & GEO Agent Skills covering research, build, optimize, and monitor, gated by CORE-EEAT and CITE rating.",
+  "author": {
+    "name": "Aaron Zhu"
+  },
+  "repository": "https://github.com/aaron-he-zhu/seo-geo-claude-skills",
+  "license": "Apache-2.0"
+}

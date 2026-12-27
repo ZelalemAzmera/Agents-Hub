@@ -1,0 +1,19 @@
+name: Strix PR Review (Managed Cloud)
+
+on:
+  pull_request:
+
+jobs:
+  strix-cloud-review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Strix Cloud PR Review
+        env:
+          STRIX_API_TOKEN: ${{ secrets.STRIX_API_TOKEN }}
+        run: |
+          curl -sSL https://strix.ai/install | bash
+          strix cloud pr-reviews start \
+            --provider github \
+            --installation-id "${{ vars.STRIX_INSTALLATION_ID }}" \
+            --repository-full-name "${{ github.repository }}" \
+            --pr-number "${{ github.event.pull_request.number }}"

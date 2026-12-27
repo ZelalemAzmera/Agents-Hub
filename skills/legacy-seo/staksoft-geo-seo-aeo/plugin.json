@@ -1,0 +1,10 @@
+{
+  "name": "staksoft-geo-seo-aeo",
+  "version": "1.0.0",
+  "description": "Web optimization skill treating SEO, GEO, and AEO as three lenses for auditing URLs and generating AI-citable, search-friendly web content.",
+  "author": {
+    "name": "Staksoft"
+  },
+  "repository": "https://github.com/staksoft/geo-seo-aeo-skill",
+  "license": "MIT"
+}

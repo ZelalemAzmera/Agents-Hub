@@ -1,0 +1,10 @@
+{
+  "name": "yanivgoldenberg-seo-geo",
+  "version": "1.15.0",
+  "description": "Universal SEO + GEO + AEO skill with canonical 100-point rubric benchmarked on 61 SaaS and AI sites, auditing technical, on-page, schema, GEO citation, AEO, and E-E-A-T.",
+  "author": {
+    "name": "Yaniv Goldenberg"
+  },
+  "repository": "https://github.com/yanivgoldenberg/seo-geo-skill",
+  "license": "PolyForm Noncommercial"
+}

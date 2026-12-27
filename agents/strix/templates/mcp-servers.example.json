@@ -1,0 +1,22 @@
+[
+  {
+    "name": "graphify",
+    "transport": "stdio",
+    "command": "D:\\Projects\\Agents\\agents\\graphify\\.venv\\Scripts\\graphify-mcp.exe",
+    "args": [],
+    "env": {},
+    "notes": "Local Graphify knowledge-graph MCP server (already enabled in ~/.strix/mcp-servers.json)."
+  },
+  {
+    "name": "custom_http_mcp",
+    "transport": "http",
+    "url": "https://example.com/mcp",
+    "auth": {
+      "kind": "bearer",
+      "token": "REPLACE_WITH_BEARER_TOKEN"
+    },
+    "allowed_tools": null,
+    "http_timeout_seconds": 30.0,
+    "notes": "Example authenticated HTTP MCP server (Strix supports bearer auth only, no interactive OAuth)."
+  }
+]

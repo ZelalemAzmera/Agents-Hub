@@ -1,0 +1,10 @@
+{
+  "name": "thesmokedev-geo-skills",
+  "version": "0.1.1",
+  "description": "Open-source GEO (Generative Engine Optimization) skill pack for scoring and optimizing AI search readiness across ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews.",
+  "author": {
+    "name": "TheSmokeDev"
+  },
+  "repository": "https://github.com/TheSmokeDev/geo-skills",
+  "license": "MIT"
+}

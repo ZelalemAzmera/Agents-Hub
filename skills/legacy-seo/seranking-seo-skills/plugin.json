@@ -1,0 +1,10 @@
+{
+  "name": "seranking-seo-skills",
+  "version": "1.0.0",
+  "description": "Production-ready Claude & Agent Skills for SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemaps, and GEO.",
+  "author": {
+    "name": "SE Ranking"
+  },
+  "repository": "https://github.com/seranking/seo-skills",
+  "license": "MIT"
+}

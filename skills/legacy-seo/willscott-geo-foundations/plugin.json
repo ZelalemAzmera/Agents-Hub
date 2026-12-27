@@ -1,0 +1,10 @@
+{
+  "name": "willscott-geo-foundations",
+  "version": "1.2.0",
+  "description": "GEO Foundations skill for making pages structurally ready to be found, understood, and cited by AI search and agents (crawl access, entity schema graph, WebMCP, llms.txt, agents.json).",
+  "author": {
+    "name": "Will Scott"
+  },
+  "repository": "https://github.com/willscott-v2/geo-foundations",
+  "license": "MIT"
+}
