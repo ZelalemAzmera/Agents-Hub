@@ -11,6 +11,7 @@ description: >-
 - **Detailed Skill Guide (`v64`)**: `d:\Projects\Agents\agents\rea\skills\reverse-engineer-anything\SKILL.md`
 - **Reference Guides**: `d:\Projects\Agents\agents\rea\skills\reverse-engineer-anything\references\`
 - **Portable Node Runtime**: `d:\Projects\Agents\agents\rea\runtime\node.exe` (`v24.24.0`, satisfies `^22.23.4 || ^24.22.1 || >=26.12.1`)
+- **Decompilers & Hooking (`D:` `tools/`)**: Frida `17.23.2`, OpenJDK `25.0.5.1` (`JAVA_HOME`), Ghidra `12.2` (`GHIDRA_INSTALL_DIR`), JADX Headless MCP `0.8.0` (`REA_JADX_MCP_JAR`)
 - **CLI / MCP Runner**: `d:\Projects\Agents\agents\rea\scripts\rea_run.ps1` (`rea-agents@7.1.0`)
 - **Cross-Agent Multipliers**: `d:\Projects\Agents\agents\rea\templates\cross-agent-multipliers.md`
 

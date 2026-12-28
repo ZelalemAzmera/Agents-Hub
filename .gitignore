@@ -26,6 +26,7 @@ memory/memory.md
 **/*.pyo
 **/node_modules/
 agents/*/runtime/
+agents/*/tools/
 **/.pw-browsers/
 **/hf_cache/
 **/.tmp/

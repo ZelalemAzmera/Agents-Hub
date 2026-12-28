@@ -5,5 +5,8 @@
   "description": "Local REA (Reverse Engineer Anything) runtime on D: for Agents Hub.",
   "dependencies": {
     "rea-agents": "7.1.0"
+  },
+  "allowScripts": {
+    "frida@17.23.2": true
   }
 }
