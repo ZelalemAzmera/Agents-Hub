@@ -32,8 +32,11 @@ These rules are **absolute, non-negotiable, and MUST be followed by every AI age
    - **Agents (`d:\Projects\Agents\agents\<agent-name>\`)**: Every specialized agent MUST live in its own isolated subfolder using `d:\Projects\Agents\templates\agent-template\` (`AGENT.md`, `SKILL.md`, `skills/`, `scripts/`, `references/`), exposed globally across all projects via the **`agents-hub`** plugin (`C:\Users\zelal\.gemini\config\plugins\agents-hub\skills` -> `d:\Projects\Agents\agents\`).
    - **Pure Skills (`d:\Projects\Agents\skills\<skill-name>\`)**: Every pure skill with no agent runtime/potential lives cleanly in its own folder under `d:\Projects\Agents\skills\`, exposed globally across all projects via the **`skills-hub`** plugin (`C:\Users\zelal\.gemini\config\plugins\skills-hub\skills` -> `d:\Projects\Agents\skills\`).
    - Never duplicate a pure skill into `agents/` just for global access—`skills-hub` already makes `d:\Projects\Agents\skills\` globally discoverable everywhere!
-2. **Always Keep `REGISTRY.md` Updated**:
-   - Whenever an agent (`agents/`) or global pure skill (`skills/`) is added, updated, or removed, immediately update `d:\Projects\Agents\REGISTRY.md` with its exact path, classification, status, and description.
+2. **Always Keep `REGISTRY.md`, `README.md` ("What's Inside"), & GitHub Synced (ZERO EXCEPTIONS)**:
+   - Whenever an agent (`agents/`), global pure skill (`skills/`), or hub capability is added, settled, updated, or removed (before moving on to the next one):
+     1) Update `d:\Projects\Agents\REGISTRY.md`, the **`"What's Inside"`** section of `d:\Projects\Agents\README.md`, and `d:\Projects\Agents\agents_manifest.json` (when applicable).
+     2) Run `python d:\Projects\Agents\scripts\hub_sync.py` so Antigravity, OpenCode, and any wired harnesses update in lockstep.
+     3) Confirm `git status --short` excludes secrets, `.venv/`, `repo/`, and private `memory/memory.md`, then **automatically `git add`, `git commit`, and `git -c http.version=HTTP/1.1 push origin main`** to `https://github.com/ZelalemAzmera/Agents-Hub.git` before continuing.
 3. **Manifest Standards**:
    - Every agent folder (`agents/<name>/`) MUST have a valid `SKILL.md` (with YAML `name` and `description`) and `AGENT.md`.
    - Every pure skill folder (`skills/<name>/`) MUST have a valid `SKILL.md` (with YAML `name` and `description`).

@@ -836,8 +836,9 @@ COMMAND_SPECS: dict[str, tuple[str, str, str]] = {
             "4. Check collisions across installed Antigravity (`~/.gemini/config/`), OpenCode (`~/.config/opencode/`), DSH (`~/.dsh/`), and `~/.agents/skills/` folders.\n"
             f"5. Perform 3-way classification: (a) Native Agent -> build in `{HUB_ROOT / 'agents' / '<name>'}` using `{HUB_ROOT / 'templates' / 'agent-template'}`; (b) Skill/Tool/MCP with Agent Potential -> STOP, explain agent potential + cross-agent multipliers, and discuss/decide with the user first (`agents/` vs `skills/`); (c) Pure Skill -> set up cleanly in `{HUB_ROOT / 'skills' / '<name>'}`.\n"
             "6. Reuse configured multi-provider failover where helpful (never print raw secrets), and design cross-agent multipliers (`prompt-master`, `strix`, `graphify`, `scroll-craft`, `ui-ux-pro-max`, `taste-skill`, `open-seo`, `agent-reach`, `omnivoice`).\n"
-            f"7. Update `{HUB_ROOT / 'REGISTRY.md'}` and run `python \"{HUB_ROOT / 'scripts' / 'hub_sync.py'}\"` so all enabled harnesses stay synced.\n"
-            "8. End with mandatory Post-Setup Reporting: verified checks + disk status, all unsettled logins/keys/restarts, and all optional repo features/extras asking which the user wants enabled."
+            f"7. Update `{HUB_ROOT / 'REGISTRY.md'}`, the `\"What's Inside\"` section of `{HUB_ROOT / 'README.md'}`, and `{HUB_ROOT / 'agents_manifest.json'}` (when applicable), then run `python \"{HUB_ROOT / 'scripts' / 'hub_sync.py'}\"` so all enabled harnesses stay synced.\n"
+            "8. When the setup is settled and verified (before continuing to the next one), verify `git status --short` has no secrets/venvs/private files, then automatically `git add`, `git commit`, and `git -c http.version=HTTP/1.1 push origin main`.\n"
+            "9. End with mandatory Post-Setup Reporting: verified checks + commit SHA + disk status, all unsettled logins/keys/restarts, and all optional repo features/extras asking which the user wants enabled."
         ),
     ),
 }
