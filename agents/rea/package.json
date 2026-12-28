@@ -1,0 +1,9 @@
+{
+  "name": "rea-hub-agent",
+  "version": "7.1.0",
+  "private": true,
+  "description": "Local REA (Reverse Engineer Anything) runtime on D: for Agents Hub.",
+  "dependencies": {
+    "rea-agents": "7.1.0"
+  }
+}

@@ -1,0 +1,26 @@
+---
+name: rea
+description: >-
+  Reverse engineer shipped native binaries, Electron/JavaScript bundles, websites, APKs, .NET/WASM artifacts, PCAPs, and recorded runtime captures with morluto/rea (`rea-agents@7.1.0` on D:), and build AgentEnv practice captures. Use when an investigation requires shipped-artifact or runtime evidence rather than ordinary source inspection.
+---
+
+# REA — Reverse Engineer Anything (`rea-agents@7.1.0`)
+
+## Paths
+- **Agent Profile**: `d:\Projects\Agents\agents\rea\AGENT.md`
+- **Detailed Skill Guide (`v64`)**: `d:\Projects\Agents\agents\rea\skills\reverse-engineer-anything\SKILL.md`
+- **Reference Guides**: `d:\Projects\Agents\agents\rea\skills\reverse-engineer-anything\references\`
+- **Portable Node Runtime**: `d:\Projects\Agents\agents\rea\runtime\node.exe` (`v24.24.0`, satisfies `^22.23.4 || ^24.22.1 || >=26.12.1`)
+- **CLI / MCP Runner**: `d:\Projects\Agents\agents\rea\scripts\rea_run.ps1` (`rea-agents@7.1.0`)
+- **Cross-Agent Multipliers**: `d:\Projects\Agents\agents\rea\templates\cross-agent-multipliers.md`
+
+## Workflow
+1. Check if the task is about a **shipped binary, compiled package, Electron app, Android APK, WASM, PCAP, SQLite DB, or live website/browser behavior** rather than plain source code you already control. (For ordinary repo source code, use normal code tools or `graphify`.)
+2. Read `skills\reverse-engineer-anything\SKILL.md` (`v64`) for evidence-contract rules (cite observations, record Evidence artifacts, and explicitly list remaining `unknowns`).
+3. Prefer calling the already-connected `rea` MCP tools, or invoke the CLI cleanly from the active workspace:
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File "d:\Projects\Agents\agents\rea\scripts\rea_run.ps1" --help
+   powershell -ExecutionPolicy Bypass -File "d:\Projects\Agents\agents\rea\scripts\rea_run.ps1" inspect-artifact "<path-to-artifact>" --json
+   powershell -ExecutionPolicy Bypass -File "d:\Projects\Agents\agents\rea\scripts\rea_run.ps1" doctor --json
+   ```
+4. Pair with `strix`, `skillspector`, `graphify`, `prompt-master`, and the UI suite (`ui-ux-pro-max`, `taste-skill`, `scroll-craft`) via `templates\cross-agent-multipliers.md` when moving from reverse engineering into security testing, knowledge graphs, or original UI reconstruction.

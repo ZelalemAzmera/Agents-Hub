@@ -777,6 +777,18 @@ SUBAGENT_SPECS: list[dict[str, str]] = [
         ),
     },
     {
+        "id": "rea",
+        "description": "Reverse Engineer Anything (`rea-agents@7.1.0`, skill v64): analyze shipped binaries, Electron/JS apps, APKs, WASM, PCAPs & AgentEnv captures.",
+        "body": (
+            f"Read `{_agent_path('rea', 'AGENT.md')}`, `skills/reverse-engineer-anything/SKILL.md`, and `templates/cross-agent-multipliers.md`.\n"
+            "Prefer connected `rea` MCP tools (`analyze_javascript_application`, `open_binary`, `inspect_web_page`, `inspect_android_package`, etc.), or run via D: portable Node:\n"
+            "```powershell\n"
+            f'powershell -ExecutionPolicy Bypass -File "{_agent_path("rea", "scripts", "rea_run.ps1")}" <command> [args]\n'
+            "```\n"
+            "Pair with `strix`, `skillspector`, `graphify`, `prompt-master`, and `taste-skill` / `ui-ux-pro-max` via `cross-agent-multipliers.md`."
+        ),
+    },
+    {
         "id": "codex",
         "description": "Cross-harness Codex CLI delegation subagent (runs non-interactive `codex exec` / `codex review` inside the active workspace).",
         "body": (
@@ -823,6 +835,11 @@ COMMAND_SPECS: dict[str, tuple[str, str, str]] = {
         "Generate speech or clone voices using OmniVoice",
         "omnivoice",
         f"Read `{_agent_path('omnivoice', 'SKILL.md')}` and run OmniVoice in the active workspace for: $ARGUMENTS",
+    ),
+    "rea": (
+        "Reverse-engineer a shipped binary, JS/Electron bundle, APK, or web target with REA on D:",
+        "rea",
+        f"Read `{_agent_path('rea', 'AGENT.md')}`, `skills/reverse-engineer-anything/SKILL.md`, and `templates/cross-agent-multipliers.md` and analyze with strict evidence citations (`observed` + `unknowns`): $ARGUMENTS",
     ),
     "setup-agent": (
         "Run the full Agents Hub repo intake workflow (SkillSpector gate, 3-way classification, collision check, isolated setup, REGISTRY + hub_sync, post-setup report)",
