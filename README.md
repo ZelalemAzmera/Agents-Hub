@@ -78,7 +78,7 @@ See **[docs/HARNESS_SETUP.md](docs/HARNESS_SETUP.md)** for full instructions cov
 | :--- | :--- | :--- | :--- |
 | **Security Gate** | `skillspector` | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Pre-install YARA + Tree-sitter + OSV CVE gatekeeper for auditing agent skills, MCPs & repos. |
 | **AppSec / Pentest** | `strix` | [usestrix/strix](https://github.com/usestrix/strix) | Autonomous AI pentester & OWASP/API auditor (Cloud + Local Docker + live `/models` failover). |
-| **Reverse Eng.** | `rea` | [morluto/rea](https://github.com/morluto/rea) | Reverse-engineer shipped binaries, Electron/JS bundles, websites, APKs, WASM & PCAPs (`rea-agents@7.1.0` MCP + CLI, Frida, Ghidra 12.2, JADX 0.8.0 & `AgentEnv`). |
+| **Reverse Eng.** | `rea` | [morluto/rea](https://github.com/morluto/rea) | Reverse-engineer shipped binaries, Electron/JS bundles, websites, APKs, WASM & PCAPs (`rea-agents@7.1.0` MCP + CLI, Frida, Ghidra 12.2, JADX 0.8.0, `kali-linux` WSL2 Kuna `1.1000`/GDB/Rizin & `AgentEnv`). |
 | **UI / Design System** | `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | BM25 design-system & token generator, 7 design skills, `shadcn`/`magic` MCP wiring, 6-viewport WCAG & Slow-4G CLS audits. |
 | **Web Craft** | `taste-skill` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Trade-weighted company/SaaS/product web builder (`start.mjs`, `copy-lint.mjs`, 100+ browser checks in `consistency.mjs`, `gate.mjs`). |
 | **Scrollytelling** | `scroll-craft` | [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) | Interactive scroll-driven hero worlds, 8 page grammars, FFmpeg video scrubbing, Playwright visual checks. |

@@ -24,4 +24,5 @@ description: >-
    powershell -ExecutionPolicy Bypass -File "d:\Projects\Agents\agents\rea\scripts\rea_run.ps1" inspect-artifact "<path-to-artifact>" --json
    powershell -ExecutionPolicy Bypass -File "d:\Projects\Agents\agents\rea\scripts\rea_run.ps1" doctor --json
    ```
-4. Pair with `strix`, `skillspector`, `graphify`, `prompt-master`, and the UI suite (`ui-ux-pro-max`, `taste-skill`, `scroll-craft`) via `templates\cross-agent-multipliers.md` when moving from reverse engineering into security testing, knowledge graphs, or original UI reconstruction.
+4. For Linux/ELF binaries, firmware, or Kuna (`1.1000`) decompilation in `kali-linux` WSL2 (with `gdb`, `rizin`, `binutils`, `strace`, `ltrace`, `wabt`, `yara`, `tshark`, and `binwalk`), invoke `powershell -NoProfile -ExecutionPolicy Bypass -File "d:\Projects\Agents\agents\rea\scripts\rea_wsl.ps1" ...` (or `wsl -d kali-linux -- kuna ...`).
+5. Pair with `strix`, `skillspector`, `graphify`, `prompt-master`, and the UI suite (`ui-ux-pro-max`, `taste-skill`, `scroll-craft`) via `templates\cross-agent-multipliers.md` when moving from reverse engineering into security testing, knowledge graphs, or original UI reconstruction.
