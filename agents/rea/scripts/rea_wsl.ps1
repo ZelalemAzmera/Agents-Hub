@@ -24,6 +24,8 @@ $wslArgs = @(
     'REA_KUNA_COMMAND=/usr/local/bin/kuna',
     'REA_KUNA_CACHE_DIR=/home/zephyr/.cache/rea/kuna',
     'REA_WABT_BIN_DIRECTORY=/usr/bin',
+    'REA_TSHARK_COMMAND=/usr/bin/tshark',
+    'REA_TSHARK_PRLIMIT_COMMAND=/usr/bin/prlimit',
     '/opt/node/bin/node',
     '/opt/rea/node_modules/rea-agents/scripts/rea.mjs'
 )

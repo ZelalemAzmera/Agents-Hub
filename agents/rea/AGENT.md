@@ -30,10 +30,10 @@ See `templates\cross-agent-multipliers.md`:
 
 ## WSL2 (`kali-linux`) Free Linux/ELF & Kuna Stack
 
-For Linux/ELF binaries, Kuna decompilation, firmware extraction, or Linux dynamic tracing (skipping commercial IDA Pro, Binary Ninja, and Hopper), use the `kali-linux` WSL2 toolchain via `scripts/rea_wsl.ps1`:
+For Linux/ELF binaries, Kuna decompilation, firmware extraction, or Linux dynamic tracing (skipping commercial IDA Pro, Binary Ninja, and Hopper), use either the global **`rea-wsl` MCP** server (configured in Antigravity `mcp_config.json` and OpenCode `opencode.jsonc`) or `scripts/rea_wsl.ps1`:
 
-- **Runtime & Decompiler (`kali-linux` in-place on `C:`):** Linux `Node v24.24.0` (`/opt/node`), `rea-agents@7.1.0` (`/opt/rea`, `/usr/local/bin/rea`), and verified open-source **`kuna 1.1000`** (`/usr/local/bin/kuna`, embedded SLEIGH specs).
-- **Free Linux RE Packages:** `gdb` (`18.1`), `rizin` (`0.9.1`), `binutils` (`objdump`), `strace` (`7.3`), `ltrace` (`0.7.91`), `file`, `wabt` (`wasm2wat 1.0.42`, `REA_WABT_BIN_DIRECTORY=/usr/bin`), `yara` (`4.6.0`), `tshark` (`4.6.10`), and `binwalk`.
+- **Runtime & Decompiler (`kali-linux` in-place on `C:`):** Linux `Node v24.24.0` (`/opt/node`), `rea-agents@7.1.0` (`/opt/rea`, `/usr/local/bin/rea`), and verified open-source **`kuna 1.1000`** (`/usr/local/bin/kuna`, embedded SLEIGH specs; standalone optimization skill synced at `d:\Projects\Agents\skills\kuna-decompiler\SKILL.md`).
+- **Free Linux RE Packages:** `gdb` (`18.1`), `rizin` (`0.9.1`), `binutils` (`objdump`), `strace` (`7.3`), `ltrace` (`0.7.91`), `file`, `wabt` (`wasm2wat 1.0.42`, `REA_WABT_BIN_DIRECTORY=/usr/bin`), `yara` (`4.6.0`), `tshark` (`4.6.10`, `REA_TSHARK_COMMAND=/usr/bin/tshark`), and `binwalk`.
 - **Example Commands:**
   ```powershell
   powershell -NoProfile -ExecutionPolicy Bypass -File "d:\Projects\Agents\agents\rea\scripts\rea_wsl.ps1" doctor --provider kuna --json

@@ -196,6 +196,9 @@ def render_frontmatter(name: str, description: str) -> str:
 def agy_mcp_to_canonical(entry: dict[str, Any]) -> dict[str, Any] | None:
     if not isinstance(entry, dict):
         return None
+    timeout_ms: int | None = None
+    if isinstance(entry.get("timeoutSeconds"), (int, float)) and entry["timeoutSeconds"] > 0:
+        timeout_ms = int(entry["timeoutSeconds"] * 1000)
     if "serverUrl" in entry or "url" in entry:
         url = str(entry.get("serverUrl") or entry.get("url") or "").strip()
         if not url:
@@ -204,6 +207,8 @@ def agy_mcp_to_canonical(entry: dict[str, Any]) -> dict[str, Any] | None:
         headers = entry.get("headers")
         if isinstance(headers, dict) and headers:
             res["headers"] = headers
+        if timeout_ms is not None:
+            res["timeout"] = timeout_ms
         return res
     if "command" in entry:
         cmd = str(entry.get("command") or "").strip()
@@ -217,6 +222,8 @@ def agy_mcp_to_canonical(entry: dict[str, Any]) -> dict[str, Any] | None:
         env = entry.get("env")
         if isinstance(env, dict) and env:
             res["environment"] = {str(k): str(v) for k, v in env.items()}
+        if timeout_ms is not None:
+            res["timeout"] = timeout_ms
         return res
     return None
 
@@ -257,13 +264,20 @@ def oc_mcp_to_canonical(entry: dict[str, Any]) -> dict[str, Any] | None:
 
 
 def canonical_to_agy(entry: dict[str, Any]) -> dict[str, Any]:
+    timeout_sec: int | None = None
+    if isinstance(entry.get("timeout"), (int, float)) and entry["timeout"] > 0:
+        timeout_sec = max(1, int(round(entry["timeout"] / 1000)))
     if entry["type"] == "remote":
         out: dict[str, Any] = {"serverUrl": entry["url"]}
         if entry.get("headers"):
             out["headers"] = entry["headers"]
+        if timeout_sec is not None:
+            out["timeoutSeconds"] = timeout_sec
         return out
     cmd_list = list(entry["command"])
     out = {"command": cmd_list[0], "args": cmd_list[1:]}
+    if timeout_sec is not None:
+        out["timeoutSeconds"] = timeout_sec
     if entry.get("environment"):
         out["env"] = entry["environment"]
     return out
@@ -780,10 +794,11 @@ SUBAGENT_SPECS: list[dict[str, str]] = [
         "id": "rea",
         "description": "Reverse Engineer Anything (`rea-agents@7.1.0`, skill v64): analyze shipped binaries, Electron/JS apps, APKs, WASM, PCAPs & AgentEnv captures.",
         "body": (
-            f"Read `{_agent_path('rea', 'AGENT.md')}`, `skills/reverse-engineer-anything/SKILL.md`, and `templates/cross-agent-multipliers.md`.\n"
-            "Prefer connected `rea` MCP tools (`analyze_javascript_application`, `open_binary`, `inspect_web_page`, `inspect_android_package`, etc.), or run via D: portable Node:\n"
+            f"Read `{_agent_path('rea', 'AGENT.md')}`, `skills/reverse-engineer-anything/SKILL.md`, `skills/kuna-decompiler/SKILL.md`, and `templates/cross-agent-multipliers.md`.\n"
+            "Prefer connected `rea` MCP tools (`analyze_javascript_application`, `open_binary`, `inspect_web_page`, `inspect_android_package`, etc.) on Windows or `rea-wsl` MCP for Kali Linux/ELF, Kuna `1.1000`, GDB, Rizin, WABT, and TShark — or run CLI:\n"
             "```powershell\n"
             f'powershell -ExecutionPolicy Bypass -File "{_agent_path("rea", "scripts", "rea_run.ps1")}" <command> [args]\n'
+            f'powershell -ExecutionPolicy Bypass -File "{_agent_path("rea", "scripts", "rea_wsl.ps1")}" <command> [args]\n'
             "```\n"
             "Pair with `strix`, `skillspector`, `graphify`, `prompt-master`, and `taste-skill` / `ui-ux-pro-max` via `cross-agent-multipliers.md`."
         ),
