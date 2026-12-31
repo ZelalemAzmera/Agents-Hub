@@ -26,6 +26,13 @@ $wslArgs = @(
     'REA_WABT_BIN_DIRECTORY=/usr/bin',
     'REA_TSHARK_COMMAND=/usr/bin/tshark',
     'REA_TSHARK_PRLIMIT_COMMAND=/usr/bin/prlimit',
+    'REA_UNBLOB_COMMAND=/opt/unblob/bin/unblob',
+    'REA_BINWALK_COMMAND=/opt/binwalk/bin/binwalk',
+    'REA_FIRMWARE_PRLIMIT_COMMAND=/usr/bin/prlimit',
+    'REA_SIGROK_COMMAND=/usr/bin/sigrok-cli',
+    'REA_SIGROK_PRLIMIT_COMMAND=/usr/bin/prlimit',
+    'REA_WAKARU_COMMAND=/usr/local/bin/wakaru',
+    'REA_JAVASCRIPT_PRLIMIT_COMMAND=/usr/bin/prlimit',
     '/opt/node/bin/node',
     '/opt/rea/node_modules/rea-agents/scripts/rea.mjs'
 )
