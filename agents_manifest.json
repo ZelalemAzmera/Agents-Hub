@@ -183,9 +183,9 @@
       "tier": "core",
       "repo_url": "https://github.com/latent-spaces/brag.git",
       "install_type": "npm_and_venv",
-      "pip_targets": ["librosa>=0.10.2", "numpy>=1.26", "scipy>=1.11", "soundfile>=0.12", "kokoro-onnx"],
+      "pip_targets": ["librosa>=0.10.2", "numpy>=1.26", "scipy>=1.11", "soundfile>=0.12", "kokoro-onnx", "torch", "transformers"],
       "check_path": "scripts/brag_run.ps1",
-      "hardware": "CPU compatible (Node.js 22+, FFmpeg, system Chrome / headless Chromium; hyperframes@0.10.85 + librosa .venv on D:)"
+      "hardware": "CPU compatible (Node.js 22+, FFmpeg, Chrome / headless Chromium; hyperframes@0.10.85, whisper-cpp b5907 + librosa/kokoro-onnx/CPU torch+transformers .venv on D:)"
     }
   ],
   "pure_skills": [

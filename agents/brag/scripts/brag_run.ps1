@@ -34,6 +34,11 @@ $env:HYPERFRAMES_NO_AUTO_INSTALL = '1'
 $env:HYPERFRAMES_NO_TELEMETRY = '1'
 $env:ORT_DISABLE_TELEMETRY = '1'
 
+$WhisperCli = Join-Path $AgentRoot 'tools\whisper-cpp\Release\whisper-cli.exe'
+if (Test-Path $WhisperCli) {
+    $env:HYPERFRAMES_WHISPER_PATH = $WhisperCli
+}
+
 $VenvScripts = Join-Path $AgentRoot '.venv\Scripts'
 $VenvPython = Join-Path $VenvScripts 'python.exe'
 if (Test-Path $VenvPython) {

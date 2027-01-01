@@ -8,7 +8,8 @@
   - `https://github.com/heygen-com/hyperframes` (`hyperframes@0.10.85`, MIT License) — HTML-to-MP4 composition renderer + bundled `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, and `media-use` skills
 - **Preinstalled Runtime on `D:` & System**:
   - **Node.js `v24.18.0`** + local `hyperframes@0.10.85` at `d:\Projects\Agents\agents\brag\node_modules\`
-  - **Python `.venv` on `D:`** (`d:\Projects\Agents\agents\brag\.venv`) with `librosa 1.1.0`, `numpy 2.5.5`, `scipy 1.18.1`, `soundfile 0.14.0`, and **`kokoro-onnx 0.7.0`** (`onnxruntime 1.32.0`, `espeakng-loader 0.2.4`) for `analyze_music_cues.py` and native `/brag --voice` Kokoro narration
+  - **Python `.venv` on `D:`** (`d:\Projects\Agents\agents\brag\.venv`) with `librosa 1.1.0`, `numpy 2.5.5`, `scipy 1.18.1`, `soundfile 0.14.0`, **`kokoro-onnx 0.7.0`** (`onnxruntime 1.32.0`, `espeakng-loader 0.2.4`) for `analyze_music_cues.py` and native `/brag --voice` Kokoro narration, plus **`torch 2.16.0+cpu` + `transformers 5.27.1`** for local **MusicGen** BGM generation
+  - **`whisper-cpp` (`b5907`, CPU x64) on `D:`** at `d:\Projects\Agents\agents\brag\tools\whisper-cpp\Release\whisper-cli.exe` (wired automatically via `HYPERFRAMES_WHISPER_PATH` in `scripts\brag_run.ps1` for `hyperframes transcribe`; downloads whisper GGML model weights on first use onto `D:` `.home\.cache`)
   - **FFmpeg & FFprobe** on `PATH` (`C:\ffmpeg-2025-09-04-git-2611874a50-full_build\bin\`)
   - **System Google Chrome** (`C:\Program Files\Google\Chrome\Application\chrome.exe`) + D:-pinned cache folders (`.home/`, `.tmp/`, `.pw-browsers/`) via `scripts\brag_run.ps1` so `C:` stays clean
 
