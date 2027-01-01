@@ -32,6 +32,14 @@ $env:TEMP = $DTmp
 $env:HYPERFRAMES_NO_UPDATE_CHECK = '1'
 $env:HYPERFRAMES_NO_AUTO_INSTALL = '1'
 $env:HYPERFRAMES_NO_TELEMETRY = '1'
+$env:ORT_DISABLE_TELEMETRY = '1'
+
+$VenvScripts = Join-Path $AgentRoot '.venv\Scripts'
+$VenvPython = Join-Path $VenvScripts 'python.exe'
+if (Test-Path $VenvPython) {
+    $env:HYPERFRAMES_PYTHON = $VenvPython
+    $env:PATH = "$VenvScripts;$env:PATH"
+}
 
 $SystemChrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe'
 if ((Test-Path $SystemChrome) -and -not $env:PUPPETEER_EXECUTABLE_PATH) {

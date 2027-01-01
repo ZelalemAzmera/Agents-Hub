@@ -8,7 +8,7 @@
   - `https://github.com/heygen-com/hyperframes` (`hyperframes@0.10.85`, MIT License) — HTML-to-MP4 composition renderer + bundled `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, and `media-use` skills
 - **Preinstalled Runtime on `D:` & System**:
   - **Node.js `v24.18.0`** + local `hyperframes@0.10.85` at `d:\Projects\Agents\agents\brag\node_modules\`
-  - **Python `.venv` on `D:`** (`d:\Projects\Agents\agents\brag\.venv`) with `librosa 1.1.0`, `numpy 2.5.5`, `scipy 1.18.1`, `soundfile 0.14.0` for `skills\brag\scripts\analyze_music_cues.py`
+  - **Python `.venv` on `D:`** (`d:\Projects\Agents\agents\brag\.venv`) with `librosa 1.1.0`, `numpy 2.5.5`, `scipy 1.18.1`, `soundfile 0.14.0`, and **`kokoro-onnx 0.7.0`** (`onnxruntime 1.32.0`, `espeakng-loader 0.2.4`) for `analyze_music_cues.py` and native `/brag --voice` Kokoro narration
   - **FFmpeg & FFprobe** on `PATH` (`C:\ffmpeg-2025-09-04-git-2611874a50-full_build\bin\`)
   - **System Google Chrome** (`C:\Program Files\Google\Chrome\Application\chrome.exe`) + D:-pinned cache folders (`.home/`, `.tmp/`, `.pw-browsers/`) via `scripts\brag_run.ps1` so `C:` stays clean
 
@@ -32,6 +32,7 @@
    ```
 
 ## Cross-Agent & Skill Quality Multipliers
+See **`d:\Projects\Agents\agents\brag\templates\cross-agent-pipeline.md`** for the full **Website → Launch Video → Social Distribution** runbook:
 - **`ui-ux-pro-max` / `taste-skill` / `scroll-craft` / `emil-skills` -> `brag`**: After building any web app or landing page, pass `<workspace>\DESIGN.md`, design tokens, real UI components, and verified screenshots directly into `/brag` or `/brag-slim` for a launch video built from real assets.
 - **`brag` -> Social Suite (`x-skills`, `linkedin-skills`, `youtube-skills`, `tiktok-skills`, `instagram-skills`, `threads-skills`, `facebook-skills`)**: Render `landscape` (1920x1080), `vertical` (1080x1920, platform-UI-safe center zone), or `square` (1080x1080) `brag.mp4` + `brag.jpg` + `share-copy.txt`, then tailor launch posts per platform.
 - **`brag` + `prompt-master` + `omnivoice`**: Use `skills/prompt-master` to sharpen the 2-second hook and punchline; pair `omnivoice` for custom 600+ language voiceovers or voice cloning (or pass `--voice` for Hyperframes' optional Kokoro TTS).

@@ -7,7 +7,7 @@ description: >-
 # Brag — Project Launch Video Agent
 
 ## Paths
-- **Agent Profile & Multipliers**: `d:\Projects\Agents\agents\brag\AGENT.md`
+- **Agent Profile & Multipliers**: `d:\Projects\Agents\agents\brag\AGENT.md` and `d:\Projects\Agents\agents\brag\templates\cross-agent-pipeline.md` (`Website → Launch Video → Social Distribution` pipeline)
 - **Full `/brag` Workflow**: `d:\Projects\Agents\agents\brag\skills\brag\SKILL.md` (references in `skills\brag\references\`, music/SFX in `skills\brag\assets\`)
 - **Lean `/brag-slim` Workflow**: `d:\Projects\Agents\agents\brag\skills\brag-slim\SKILL.md` (identical to `skills\brag\slim.md`; auto-selected for frontier models unless `--full` or `--voice` is requested)
 - **Bundled Hyperframes Companion Skills**:
