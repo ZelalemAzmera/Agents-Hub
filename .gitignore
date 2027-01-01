@@ -34,6 +34,7 @@ agents/*/tools/
 **/.pytest_cache/
 **/.ruff_cache/
 **/.mypy_cache/
+agents/brag/.home/
 
 # === Heavy Local Upstream Clones & Scratch Folders ===
 agents/*/repo/

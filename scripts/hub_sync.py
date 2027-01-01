@@ -804,6 +804,20 @@ SUBAGENT_SPECS: list[dict[str, str]] = [
         ),
     },
     {
+        "id": "brag",
+        "description": "Launch Video Agent (latent-spaces/brag v0.6.0 + hyperframes@0.10.85 on D:): turns any project or site into a 15-25s brag.mp4, frame-0 brag.jpg, and share-copy.txt via /brag or /brag-slim.",
+        "body": (
+            f"Read `{_agent_path('brag', 'AGENT.md')}` and `{_agent_path('brag', 'SKILL.md')}` first.\n"
+            f"- For `/brag-slim` (or qualifying frontier models unless `--full`/`--voice` is set), follow `{_agent_path('brag', 'skills', 'brag-slim', 'SKILL.md')}`.\n"
+            f"- Otherwise follow `{_agent_path('brag', 'skills', 'brag', 'SKILL.md')}` plus bundled Hyperframes companion skills (`{_agent_path('brag', 'skills', 'hyperframes')}`, `hyperframes-cli`, `hyperframes-registry`, `media-use`).\n"
+            "Run Hyperframes commands and custom audio cue extraction via D:-pinned runner:\n"
+            "```powershell\n"
+            f'powershell -NoProfile -ExecutionPolicy Bypass -File "{_agent_path("brag", "scripts", "brag_run.ps1")}" <command> [args]\n'
+            "```\n"
+            "Pair with `ui-ux-pro-max` / `taste-skill` / `scroll-craft` / `emil-skills`, `prompt-master`, `omnivoice`, and Social Suite (`x-skills`, `linkedin-skills`, `youtube-skills`, `tiktok-skills`, `instagram-skills`, `threads-skills`, `facebook-skills`)."
+        ),
+    },
+    {
         "id": "codex",
         "description": "Cross-harness Codex CLI delegation subagent (runs non-interactive `codex exec` / `codex review` inside the active workspace).",
         "body": (
@@ -850,6 +864,16 @@ COMMAND_SPECS: dict[str, tuple[str, str, str]] = {
         "Generate speech or clone voices using OmniVoice",
         "omnivoice",
         f"Read `{_agent_path('omnivoice', 'SKILL.md')}` and run OmniVoice in the active workspace for: $ARGUMENTS",
+    ),
+    "brag": (
+        "Turn the current project website or app into a 15-25s launch video (brag.mp4 + frame-0 brag.jpg + share-copy.txt)",
+        "brag",
+        f"Read `{_agent_path('brag', 'AGENT.md')}` and `{_agent_path('brag', 'skills', 'brag', 'SKILL.md')}` (auto-dispatching to `slim.md` when applicable unless `--full`/`--voice` is set) and produce the launch video cleanly in `<workspace>/brag-output/` using `{_agent_path('brag', 'scripts', 'brag_run.ps1')}` for: $ARGUMENTS",
+    ),
+    "brag-slim": (
+        "Build a launch video directly using /brag-slim (no Hyperframes or bundled assets) for the current project or URL",
+        "brag",
+        f"Read `{_agent_path('brag', 'AGENT.md')}` and `{_agent_path('brag', 'skills', 'brag-slim', 'SKILL.md')}` and produce the launch video cleanly in `<workspace>/brag-output/` for: $ARGUMENTS",
     ),
     "rea": (
         "Reverse-engineer a shipped binary, JS/Electron bundle, APK, or web target with REA on D:",

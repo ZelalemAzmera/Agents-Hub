@@ -87,6 +87,7 @@ See **[docs/HARNESS_SETUP.md](docs/HARNESS_SETUP.md)** for full instructions cov
 | **Code Knowledge** | `graphify` | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | AST, document & video knowledge graph builder + Graphify Cloud MCP. |
 | **Web Research** | `agent-reach` | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Read-only research across Web, YouTube transcripts, GitHub, X, Reddit, Facebook, Instagram & podcasts. |
 | **Voice / TTS** | `omnivoice` | [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) | Zero-shot voice cloning, voice design & multilingual TTS across 600+ languages. |
+| **Launch Video** | `brag` | [latent-spaces/brag](https://github.com/latent-spaces/brag) | Turn any project or website into a 15–25s launch video (`/brag` with Hyperframes + CC0/CC-BY audio + `librosa` cues, or `/brag-slim`) with frame-0 `brag.jpg` poster & `share-copy.txt`. |
 | **Social Growth (7)** | `linkedin-skills`, `x-skills`, `instagram-skills`, `youtube-skills`, `tiktok-skills`, `threads-skills`, `facebook-skills` | `sergebulaev/*` | Draft-ready platform marketers, humanizers, hook extractors & content planners (zero keys needed; optional Publora/Apify/Pixfaro). |
 
 ### Pure Skills (`skills/`)
